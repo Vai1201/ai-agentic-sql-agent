@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]
@@ -207,10 +207,24 @@ marimo/_static/
 marimo/_lsp/
 __marimo__/
 =======
+# Environment variables
 .env
+
+# Virtual environment
 venv/
+env/
+
+# Python cache
 __pycache__/
 *.pyc
+
+# VS Code
 .vscode/
+<<<<<<< HEAD
 .streamlit/
 >>>>>>> 864cace (Initial commit - Agentic AI SQL generator)
+=======
+
+# OS files
+.DS_Store
+>>>>>>> 206d9aa (Initial commit with project files)
